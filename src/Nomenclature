@@ -1,0 +1,16 @@
+	//System.out.println();---> 'sysout' --->ctrl+Space
+
+	==>package-->it is like a folder where we organise the file
+
+	We Follow camel case conversion for the package name
+
+	Ex: Automation Testing----->automationTesting
+	first letter of the first world will be small letter and the first letter of the subsequent words will be capital letter
+
+
+	==>Class file/ java file
+
+	We Follow pascal case conversion for java file-->first letter of each word is capital letter
+
+	EX: Learning Testing ----->LearningTesting
+

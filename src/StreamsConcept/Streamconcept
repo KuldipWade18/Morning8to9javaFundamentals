@@ -1,0 +1,14 @@
+   //Streams is a concept introduced in JDK 1.8
+
+        //Back in the year 2000, the major problem was to collect information from different sources and storing it properly
+        //In the year 2004, we have achieved the problem of storing the information from multiple sources, but we are not making any sense of the data
+        //"Not making any sense of data means the analysing the information"
+
+        //This is where the concept of Streams is solving the issues.
+
+        //Google was the first to identify this issue and they have invented a tool called as "Map" which will help them analyse the information about their google products
+        //Then came "Apache Hadoop" from the Apache team, which will help us perform the data analysis and gives us the clear report
+
+        //Stream --> Used for processing the information only. It does not store any sort of information
+
+        //Understand stream like a Stream of water --> Once the operations on the stream are performed, then we cannot reuse the same stream
